@@ -21,7 +21,7 @@ Content-Type: application/json
 
 | key      | 설명            | 타입   | 비고 |
 | -------- | --------------- | ------ | ---- |
-| participants    | 참여자 nickname, percent      | String |      |
+| participants    | 참여자 nickname, percent      | [ ] |      |
 
 #### 성공
 
@@ -31,7 +31,16 @@ Content-Type: application/json
     "success": true,
     "message": "방 결과 정보 가져오기 성공",
     "data": {
-        "participants": "김지현"
+        "Participant": [
+          {
+            "nickname": "지현",
+            "percent": 40
+          },
+          {
+            "nickname": "재은",
+            "percent": 20
+          }
+        ]
     }
 }
 ```

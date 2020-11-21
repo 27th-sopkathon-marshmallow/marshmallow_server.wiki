@@ -21,10 +21,10 @@ Content-Type: application/json
 
 | key      | 설명            | 타입   | 비고 |
 | -------- | --------------- | ------ | ---- |
-| participants    | 참여자 nickname      | String |      |
-| title | 방 제목 | String |      |
-| startTime | 시작 시간          | String |      |
-| limitTime | 제한 시간          | String |      |
+| title | 방 제목  | String |      |
+| startTime | 시작 시간 | String |      |
+| limitTime   | 제한 시간 | String |      |
+| Participant | 참가자    | [ ]    |      |
 
 #### 성공
 
@@ -36,7 +36,15 @@ Content-Type: application/json
     "data": {
         "title": "오후 7시 축구 경기",
         "startTime": "2020-11-22 11:00:00",
-        "limitTime": "2020-11-22 14:00:00"
+        "limitTime": "2020-11-22 14:00:00",
+      	"Participant": [
+          {
+            "nickname": "지현"
+          }, 
+          {
+            "nickname": "재은"
+          }
+        ]
     }
 }
 ```
