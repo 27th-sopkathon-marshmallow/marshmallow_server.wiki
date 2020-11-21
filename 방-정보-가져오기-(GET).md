@@ -19,8 +19,8 @@ Content-Type: application/json
 | -------- | --------------- | ------ | ---- |
 | title | 방 제목  | String |      |
 | startTime | 시작 시간 | String |      |
-| limitTime   | 제한 시간 | String |      |
-| Participant | 참가자    | [ ]    |      |
+| limitTime   | 제한 시간                | String |      |
+| Participant | 참가자 nickname, percent | [ ]    |      |
 
 #### 성공
 
@@ -35,10 +35,12 @@ Content-Type: application/json
         "limitTime": "2020-11-22 14:00:00",
       	"Participant": [
           {
-            "nickname": "지현"
+            "nickname": "지현",
+            "percent": 40
           }, 
           {
-            "nickname": "재은"
+            "nickname": "재은",
+            "percent": 20
           }
         ]
     }
