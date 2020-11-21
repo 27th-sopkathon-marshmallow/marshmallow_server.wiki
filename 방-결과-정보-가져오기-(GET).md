@@ -63,6 +63,6 @@ Content-Type: application/json
 {
     "status": 500,
     "success": false,
-    "message": "방 정보 가져오기 실패"
+    "message": "방 결과 정보 가져오기 실패"
 }
 ```
