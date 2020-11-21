@@ -24,31 +24,31 @@ Content-Type: application/json
 {
     "status": 200,
     "success": true,
-    "message": "로그인 성공.",
+    "message": "방 코드로 들어가기 조회성공",
     "data": {
-        "email": "dudgns3tp@naver.com",
-        "password": "ZuBmvWEHKkHIzw/SOHlnhh0TUsktRe8m7/pCRZstYbU4BB877VE8polvFQPeX6LAEHt5GjVRBI4/N3N1tidj5w==",
-        "userName": "영훈"
+        "title": "adfad",
+        "limitTime": "12:00:00p",
+        "startTime": "13:00:00p"
     }
 }
 ```
 
 #### 실패
-* Request null values (email, password 값이 들어오지 않음) 
+* Request null values (code 값이 들어오지 않음, 아무값도 들어오지 않은 경우) 
 ```json
 {
     "status": 400,
     "success": false,
-    "message": "필요한 값이 없습니다."
+    "message": "방 코드가 제대로 되지 않았음"
 }
 ```
 
-* miss matched password (비밀번호 불일치) 
+* miss matched code (코드 불일치, 존재하지 않는 코드의 경우) 
 ```json
 {
     "status": 400,
     "success": false,
-    "message": "비밀번호가 일치하지 않습니다"
+    "message": "존재하지 않는 방입니다"
 }
 ```
 
@@ -57,7 +57,7 @@ Content-Type: application/json
 {
     "status": 500,
     "success": false,
-    "message": "로그인 실패."
+    "message": ""
 }
 ```
 ------
