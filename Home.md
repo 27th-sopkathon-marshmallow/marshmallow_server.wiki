@@ -6,7 +6,7 @@
 
 
 ### 방 정보 가져오기 (GET)
-* [POST - /room/:id](https://github.com/27th-sopkathon-marshmallow/marshmallow_server/wiki/방-정보-가져오기-(GET))
+* [GET - /room/:id](https://github.com/27th-sopkathon-marshmallow/marshmallow_server/wiki/방-정보-가져오기-(GET))
 
 
 
