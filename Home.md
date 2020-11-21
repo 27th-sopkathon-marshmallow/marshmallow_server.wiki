@@ -1,4 +1,4 @@
-# BaseURI : 
+# BaseURI : http://15.164.52.140:3000
 
 ### 방 생성하기 (POST)
 * [POST - /room/create (방 생성하기)](https://github.com/27th-sopkathon-marshmallow/marshmallow_server/wiki/방-생성하기-(POST))
